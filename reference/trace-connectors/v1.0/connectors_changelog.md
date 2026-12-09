@@ -2,7 +2,7 @@
 
 ## [](#change-log)Change Log
 
-PDF generated on: 2026-11-06 14:42:34 UTC
+PDF generated on: 2026-12-09 18:00:24 UTC
 
 ### [](#version-1-0-ratified)Version 1.0 (Ratified)
 
